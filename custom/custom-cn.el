@@ -6,7 +6,7 @@
 ;; https://github.com/rime/librime
 (when (require-package 'rime)
   (if (eq system-type 'darwin) (setq rime-librime-root "~/.emacs.d/librime/dist"))
-  (setq rime-show-candidate 'popup)
+  (setq rime-show-candidate 'posframe)
   (setq default-input-method 'rime)
   (require 'rime)
   )
