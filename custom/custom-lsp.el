@@ -3,6 +3,7 @@
 ;;; java coding
 ;;; Code:
 
+;; LSPMODE
 (use-package lsp-mode
   :defer t
   :commands lsp
@@ -18,14 +19,8 @@
   :bind (:map lsp-mode-map ("C-c C-f" . lsp-format-buffer))
   :hook ((python-mode go-mode rust-mode
                       js-mode js2-mode typescript-mode web-mode
-                      c-mode c++-mode objc-mode) . lsp-deferred)
-  :config
-  (defun lsp-update-server ()
-    "Update LSP server."
-    (interactive)
-    ;; Equals to `C-u M-x lsp-install-server'
-    (lsp-install-server t)))
-;; -LSPPac
+                      c-mode c++-mode objc-mode) . lsp-deferred))
+;; -LSPMODE
 
 ;; LSPUI
 (use-package lsp-ui
@@ -63,6 +58,7 @@
   (advice-add #'keyboard-quit :before #'lsp-ui-doc-hide))
 ;; -LSPUI
 
+;; LSPJava
 (use-package lsp-java
   :after lsp-mode
   :if (executable-find "mvn")
@@ -72,6 +68,8 @@
   (lsp-java-java-path "/usr/lib/jvm/jdk-21.0.8/bin/java")
   (lsp-java-server-install-dir (expand-file-name "~/eclipse.jdt.ls/server/"))
   (lsp-java-workspace-dir (expand-file-name "~/eclipse.jdt.ls/workspace/")))
+
+;; -LSPJava
 
 ;; DAPPac
 (use-package dap-mode
