@@ -8,6 +8,5 @@
   (global-undo-tree-mode)
   )
 
-
-(provide 'custom-misc.el)
+(provide 'custom-misc)
 ;;; custom-misc.el ends here

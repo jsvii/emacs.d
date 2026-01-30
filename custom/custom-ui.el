@@ -4,7 +4,7 @@
 
 (if (display-graphic-p)
     (progn
-      (set-face-attribute 'default nil :height 200)))
+      (set-face-attribute 'default nil :height 170)))
 
 (global-hl-line-mode +1)
 

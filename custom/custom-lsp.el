@@ -34,7 +34,7 @@
            '(c-mode-hook
              c++-mode-hook
              c-or-c++-mode-hook
-             java-mode-hook
+             ;; java-mode-hook
              css-mode-hook
              ;;typescript-mode-hook
              ;;js-mode-hook

@@ -10,7 +10,7 @@
 (require 'custom-org)
 (require 'custom-ui)
 (require 'custom-utils)
-(require 'custom-lsp)
+;; (require 'custom-lsp)
 (require 'custom-coding-style)
 (require 'custom-misc)
 
