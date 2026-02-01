@@ -2,10 +2,12 @@
 ;;; Commentary:
 ;;; Code:
 
-;; use-package in future
+(when (maybe-require-package 'undo-tree)
+  (setq undo-tree-history-directory-alist '(("." . "~/.emacs/undo")))
+  (global-undo-tree-mode)
+  )
 
 
-;;(require 'custom-profile)
 (require 'custom-rime)
 (require 'custom-font)
 (require 'custom-org)
@@ -13,7 +15,7 @@
 (require 'custom-utils)
 ;; (require 'custom-lsp)
 (require 'custom-coding-style)
-(require 'custom-misc)
+(require 'custom-mise)
 
 (provide 'custom-init)
 ;;; custom-init.el ends here
