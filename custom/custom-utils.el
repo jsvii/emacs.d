@@ -9,7 +9,6 @@
 
 
 
-
 (with-eval-after-load 'treemacs
   (progn
     (setq treemacs-collapse-dirs                 3

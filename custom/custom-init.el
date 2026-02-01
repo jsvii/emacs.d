@@ -6,7 +6,8 @@
 
 
 ;;(require 'custom-profile)
-(require 'custom-cn)
+(require 'custom-rime)
+(require 'custom-font)
 (require 'custom-org)
 (require 'custom-ui)
 (require 'custom-utils)

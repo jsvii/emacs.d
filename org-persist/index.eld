@@ -1,0 +1,2 @@
+;;   -*- mode: lisp-data; -*-
+((:container ((elisp org-element--headline-cache) (elisp org-element--cache) (version "2.3")) :persist-file "ab/537a83-713f-48bc-a0be-133a52b0308d" :associated (:hash "5a22946e446fd7a8c4b123e2947d8649" :file "/Users/leo/workspace/leo/macshortcuts/README.org" :inode 728902) :expiry 30 :last-access 1769766739.716376 :last-access-hr "2026-01-30T17:52:19+0800") (:container ((index "3.2")) :persist-file "ee/4797b5-f1e9-4ba2-89c3-b9b5d9e0d2ca" :associated nil :expiry never :last-access 1769766724.978843 :last-access-hr "2026-01-30T17:52:04+0800"))
