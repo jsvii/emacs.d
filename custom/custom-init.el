@@ -7,7 +7,7 @@
   (global-undo-tree-mode)
   )
 
-
+(require 'custom-h5)
 (require 'custom-rime)
 (require 'custom-font)
 (require 'custom-org)

@@ -12,6 +12,7 @@
 
 (use-package
   web-mode
+  :ensure t
   :config
   (setq web-mode-indent-style 2)
   (setq web-mode-markup-indent-offset 2)
